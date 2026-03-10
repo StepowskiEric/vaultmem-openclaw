@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaultmem-openclaw"
+version = "0.1.0"
+description = "OpenClaw and claw-runtime integration companion for vaultmem."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "PyYAML>=6.0,<7",
+  "vaultmem @ git+https://github.com/StepowskiEric/vaultmem.git",
+]
+authors = [{ name = "vaultmem-openclaw contributors" }]
+license = { text = "MIT" }
+keywords = ["openclaw", "vaultmem", "memory", "agent", "companion"]
+
+[project.scripts]
+openclaw-companion = "openclaw_companion.cli:main"
+
+[tool.setuptools]
+packages = ["openclaw_companion"]

@@ -1,0 +1,2 @@
+"""OpenClaw companion package."""
+

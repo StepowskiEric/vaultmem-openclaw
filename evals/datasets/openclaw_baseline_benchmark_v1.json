@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "name": "openclaw-baseline-v1",
+  "description": "Nightly regression gates for baseline objective completion and efficiency.",
+  "gates": {
+    "minimum_score": 70.0,
+    "minimum_pass_ratio": 0.7,
+    "minimum_runs_started": 5,
+    "allow_hard_fail": false
+  },
+  "metrics": [
+    {
+      "id": "completion_rate",
+      "label": "Completion Rate",
+      "direction": "higher",
+      "weight": 0.24,
+      "target": 0.9,
+      "pass": 0.75,
+      "fail": 0.55,
+      "unit": "ratio"
+    },
+    {
+      "id": "failure_rate",
+      "label": "Failure Rate",
+      "direction": "lower",
+      "weight": 0.2,
+      "target": 0.06,
+      "pass": 0.12,
+      "fail": 0.25,
+      "unit": "ratio"
+    },
+    {
+      "id": "avg_duration_sec",
+      "label": "Average Runtime (sec)",
+      "direction": "lower",
+      "weight": 0.12,
+      "target": 90.0,
+      "pass": 180.0,
+      "fail": 420.0,
+      "unit": "seconds"
+    },
+    {
+      "id": "tool_calls_per_run",
+      "label": "Tool Calls / Run",
+      "direction": "lower",
+      "weight": 0.1,
+      "target": 1.5,
+      "pass": 3.0,
+      "fail": 6.0,
+      "unit": "ratio"
+    },
+    {
+      "id": "tokens_per_completion",
+      "label": "Tokens / Completion",
+      "direction": "lower",
+      "weight": 0.16,
+      "target": 9000.0,
+      "pass": 18000.0,
+      "fail": 45000.0,
+      "unit": "tokens"
+    },
+    {
+      "id": "hook_failure_signals_24h",
+      "label": "Hook Failure Signals (24h)",
+      "direction": "lower",
+      "weight": 0.08,
+      "target": 2.0,
+      "pass": 6.0,
+      "fail": 15.0,
+      "unit": "count"
+    },
+    {
+      "id": "log_window_coverage",
+      "label": "Log Coverage Flag",
+      "direction": "higher",
+      "weight": 0.1,
+      "target": 1.0,
+      "pass": 1.0,
+      "fail": 0.0,
+      "unit": "bool"
+    }
+  ]
+}

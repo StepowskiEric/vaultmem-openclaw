@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "benchmark_name": "openclaw-baseline-v1",
+  "updated_at": "2026-02-28T19:12:24.432880+00:00",
+  "source_run_id": "20260228T191224Z",
+  "score_pct": 87.361,
+  "metrics": {
+    "completion_rate": 1.0,
+    "failure_rate": 0.0,
+    "avg_duration_sec": 9.641,
+    "tool_calls_per_run": 0.5,
+    "tokens_per_completion": 14937.666667,
+    "hook_failure_signals_24h": 0.0,
+    "log_window_coverage": 0.0
+  }
+}
